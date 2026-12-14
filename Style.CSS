@@ -1,0 +1,279 @@
+﻿{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #171414;
+    color: #f5eeee;
+    line-height: 1.7;
+}
+header {
+    background: linear-gradient(135deg, #160d0b, #671b0e, #d9470b);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+    border-bottom: 5px solid #ff7518;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    text-shadow: 2px 3px 8px #000;
+}
+
+header p {
+    color: #ffe0c2;
+    font-size: 16px;
+}
+
+.navbar {
+    background: #241513;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    padding: 16px 22px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #c43b13;
+    color: #fff3dc;
+}
+
+main {
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 280px 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+aside {
+    background: #251b19;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    border-top: 5px solid #ff5a1f;
+}
+
+aside h3 {
+    color: #ff7938;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+aside p {
+    font-size: 14px;
+    margin-bottom: 18px;
+    color: #e0ceca;
+}
+
+aside ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+aside li {
+    margin-bottom: 9px;
+}
+
+aside li a {
+    display: block;
+    text-decoration: none;
+    background: #38231d;
+    color: #ffb17b;
+    padding: 10px 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+aside li a:hover {
+    background: #c43b13;
+    color: white;
+    transform: translateX(5px);
+}
+
+section, article {
+    min-width: 0;
+}
+
+section h2,
+article h2 {
+    color: #ff7938;
+    font-size: 20px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #613024;
+}
+
+section h3,
+article h3 {
+    color: #ff9b50;
+    margin: 15px 0 8px;
+}
+
+section p,
+article p {
+    color: #e0ceca;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+section h2,
+article h2 {
+    background: #291d1a;
+    padding: 17px;
+    border-radius: 10px 10px 0 0;
+}
+
+section p,
+article p {
+    background: #291d1a;
+    padding: 15px;
+    border-radius: 0 0 10px 10px;
+}
+
+section hr,
+article hr {
+    border: none;
+    border-top: 2px solid #613024;
+    margin: 25px 0;
+}
+
+section a,
+article a {
+    color: #ff8b45;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover,
+article a:hover {
+    color: #ffd166;
+    text-decoration: underline;
+}
+
+.info-box {
+    background: linear-gradient(135deg, #6e1d0c, #d9470b);
+    padding: 22px;
+    border-radius: 12px;
+    margin: 15px 0;
+    border-left: 5px solid #ffae42;
+}
+
+.info-box h3,
+.info-box p {
+    color: white;
+    background: transparent;
+    padding: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #291d1a;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px 0 25px;
+    font-size: 13px;
+}
+
+th {
+    background: #a52c13;
+    color: white;
+    padding: 13px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #49302a;
+    color: #e0ceca;
+}
+
+tr:hover td {
+    background: #42251d;
+}
+
+footer {
+    background: #241513;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 4px solid #d9470b;
+}
+
+footer p {
+    color: #ffb17b;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 1050px) {
+    main {
+        grid-template-columns: 250px 1fr;
+    }
+
+    article {
+        grid-column: 2;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    header {
+        padding: 50px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar a {
+        padding: 12px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        padding: 0 15px;
+        margin: 20px auto;
+    }
+
+    aside, section, article {
+        width: 100%;
+    }
+
+    section h2,
+    article h2 {
+        font-size: 18px;
+    }
+}

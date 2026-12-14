@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Student Information Form</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+h1, h3 {
+    text-align: center;
+}
+
+h3 {
+    border-top: 2px solid rgb(13, 9, 1);
+    border-bottom: 2px solid rgb(6, 5, 2);
+    padding: 8px;
+}
+
+h4 {
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+}
+
+label {
+    width: 140px;
+    font-size: 13px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+    }
+
+    label {
+        width: 120px;
+    }
+}
+
+@media print {
+    body {
+        margin: 10mm;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<p>Republic of the Philippines</p>
+<strong>Northwest Samar State University</strong>
+<p>Rueda St., Calbayog City 6710</p>
+<p>Website: http://www.nwssu.edu.ph</p>
+<p>Email: main@nwssu.edu.ph</p>
+<p>Telefax: (055) 209 3657</p>
+
+<h3>GUIDANCE AND TESTING OFFICE</h3>
+<h1>STUDENT INFORMATION FORM</h1>
+
+<div class="section">
+<h4>APPLICATION INFORMATION</h4>
+<div class="row">
+<div>
+<div class="field"><label>Official Receipt No.:</label><input></div>
+<div class="field"><label>Application No.:</label><input></div>
+<div class="field"><label>School Year:</label><input></div>
+</div>
+<div>
+<div class="field"><label>1st Priority:</label><input></div>
+<div class="field"><label>2nd Priority:</label><input></div>
+<div class="field"><label>Program to Take:</label><input></div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h4>STUDENT NAME</h4>
+<div class="row">
+<div class="field"><label>Title:</label><input></div>
+<div class="field"><label>Last Name:</label><input></div>
+<div class="field"><label>First Name:</label><input></div>
+<div class="field"><label>Middle Name:</label><input></div>
+</div>
+</div>
+
+<div class="section">
+<h4>PERSONAL INFORMATION</h4>
+<div class="row">
+<div>
+<div class="field"><label>Zip Code:</label><input></div>
+<div class="field"><label>House Number:</label><input></div>
+<div class="field"><label>Address:</label><input></div>
+<div class="field"><label>City/Town:</label><input></div>
+<div class="field"><label>Province:</label><input></div>
+<div class="field"><label>Country:</label><input></div>
+<div class="field"><label>Mobile Number:</label><input></div>
+<div class="field"><label>Email Address:</label><input></div>
+</div>
+<div>
+<div class="field"><label>Sex:</label><input></div>
+<div class="field"><label>Age:</label><input></div>
+<div class="field"><label>Place of Birth:</label><input></div>
+<div class="field"><label>Date of Birth:</label><input></div>
+<div class="field"><label>Civil Status:</label><input></div>
+<div class="field"><label>Citizenship:</label><input></div>
+<div class="field"><label>Religion:</label><input></div>
+<div class="field"><label>Vaccination Status:</label><input></div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h4>PERSON TO NOTIFY IN CASE OF EMERGENCY</h4>
+<div class="row">
+<div>
+<div class="field"><label>Guardian Name:</label><input></div>
+<div class="field"><label>Address:</label><input></div>
+<div class="field"><label>Email Address:</label><input></div>
+</div>
+<div>
+<div class="field"><label>Mobile Number:</label><input></div>
+<div class="field"><label>Phone Number:</label><input></div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h4>ACADEMIC INFORMATION</h4>
+<div class="row">
+<div>
+<div class="field"><label>Primary School:</label><input></div>
+<div class="field"><label>Secondary School:</label><input></div>
+<div class="field"><label>Last School Attended:</label><input></div>
+<div class="field"><label>Degree:</label><input></div>
+<div class="field"><label>Strand and Track:</label><input></div>
+</div>
+<div>
+<div class="field"><label>Year Graduated:</label><input></div>
+<div class="field"><label>Year Graduated:</label><input></div>
+<div class="field"><label>Year Graduated:</label><input></div>
+<div class="field"><label>G.W.A:</label><input></div>
+<div class="field"><label>LRN:</label><input></div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h4>FAMILY INFORMATION</h4>
+<div class="row">
+<div>
+<div class="field"><label>Father's Name:</label><input></div>
+<div class="field"><label>Education:</label><input></div>
+<div class="field"><label>Address:</label><input></div>
+<div class="field"><label>Occupation:</label><input></div>
+<div class="field"><label>Mother's Name:</label><input></div>
+<div class="field"><label>Education:</label><input></div>
+<div class="field"><label>Address:</label><input></div>
+<div class="field"><label>Occupation:</label><input></div>
+</div>
+<div>
+<div class="field"><label>Father's Income:</label><input></div>
+<div class="field"><label>Mobile Number:</label><input></div>
+<div class="field"><label>Phone Number:</label><input></div>
+<div class="field"><label>Mother's Income:</label><input></div>
+<div class="field"><label>Mobile Number:</label><input></div>
+<div class="field"><label>Phone Number:</label><input></div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h4>IF MARRIED</h4>
+<div class="row">
+<div class="field"><label>Spouse's Name:</label><input></div>
+<div class="field"><label>Income/Month:</label><input></div>
+</div>
+</div>
+<div class="section">
+    <div class="row">
+        <div>
+            <div class="field"><label>Educational Attainment:</label><input></div>
+            <div class="field"><label>Address:</label><input></div>
+            <div class="field"><label>Occupation:</label><input></div>
+        </div>
+        <div>
+            <div class="field"><label>Mobile Number:</label><input></div>
+            <div class="field"><label>Phone Number:</label><input></div>
+        </div>
+    </div>
+</div>
+
+<p class="office-note">
+    PLEASE LEAVE THIS PORTION BLANK FOR GUIDANCE AND TESTING OFFICE USE
+</p>
+
+<div class="row">
+    <div class="field"><label>IQ Recommended:</label><input></div>
+    <div class="field"><label>Verbal Description:</label><input></div>
+    <div class="field"><label>Test Taken:</label><input></div>
+</div>
+
+<div class="field">
+    <label>Course/Program:</label>
+    <input>
+</div>
+
+</div>
+</body>
+</html>
